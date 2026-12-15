@@ -1,0 +1,17 @@
+{
+  "name": "stock-market-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Finnhub-powered stock market dashboard with PostgreSQL portfolio tools.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check public/app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
